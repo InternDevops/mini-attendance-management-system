@@ -263,25 +263,25 @@ database/attendance_management.sql
 
 ## Login
 
-> Add `screenshots/login.png`
+![](screenshots/login.png)
 
 ---
 
 ## Dashboard
 
-> Add `screenshots/dashboard.png`
+![](screenshots/dashboard.png)
 
 ---
 
 ## Employee Management
 
-> Add `screenshots/employees.png`
+![](screenshots/employees.png)
 
 ---
 
 ## Attendance Management
 
-> Add `screenshots/attendance.png`
+![](screenshots/attendance.png)
 
 ---
 
@@ -290,16 +290,6 @@ database/attendance_management.sql
 ![Swagger API](screenshots/swagger.png)
 
 ---
-
-## 📸 Project Preview
-
-| Login | Dashboard |
-|--------|-----------|
-| ![](screenshots/login.png) | ![](screenshots/dashboard.png) |
-
-| Employee Management | Attendance Management |
-|---------------------|-----------------------|
-| ![](screenshots/employees.png) | ![](screenshots/attendance.png) |
 
 
 # ✨ Implemented Features
