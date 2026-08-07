@@ -208,6 +208,9 @@ Execute
 database/attendance_management.sql
 ```
 
+Start the backend.
+
+Register the first admin user using the application.
 ---
 
 # 👤 Default Admin Login
