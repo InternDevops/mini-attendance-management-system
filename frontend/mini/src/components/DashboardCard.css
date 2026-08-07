@@ -1,0 +1,41 @@
+.dashboard-card{
+
+background:white;
+
+border-radius:15px;
+
+padding:20px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+transition:.3s;
+
+margin-bottom:20px;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.dashboard-card h6{
+
+color:#64748B;
+
+font-weight:600;
+
+}
+
+.dashboard-card h2{
+
+font-size:34px;
+
+font-weight:700;
+
+margin-top:10px;
+
+}
